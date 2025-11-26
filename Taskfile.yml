@@ -1,0 +1,20 @@
+version: '3'
+
+tasks:
+  default:
+    cmds:
+      - echo "{{.GREETING}}"
+    silent: true
+
+  build:
+    dir: 'build/'
+    cmds:
+      - cmake ..
+      - cmake --build .
+
+  run:
+    dir: 'build/'
+    cmds:
+      - cmake ..
+      - cmake --build .
+      - ./main.exe 
